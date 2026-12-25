@@ -1,0 +1,945 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Jaanuluu ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(135deg,#ffe0eb,#fbc2d7,#f8d8ff);
+  color: #873454;
+  overflow-x: hidden;
+}
+
+.screen {
+  min-height: 100vh;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 25px 15px;
+  text-align: center;
+}
+
+.screen.active {
+  display: flex;
+  animation: appear .8s ease;
+}
+
+@keyframes appear {
+  from {opacity:0;transform:translateY(15px)}
+  to {opacity:1;transform:translateY(0)}
+}
+
+h1,h2 {
+  font-family: 'Playfair Display',serif;
+}
+
+h1 {
+  font-size: clamp(32px,7vw,55px);
+  margin: 15px 0;
+}
+
+p {
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+.card {
+  background: rgba(255,255,255,.8);
+  backdrop-filter: blur(12px);
+  width: min(420px,95%);
+  padding: 35px 24px;
+  border-radius: 28px;
+  box-shadow: 0 15px 45px #b65c8530;
+  border: 1px solid #ffffffa0;
+}
+
+.heart {
+  font-size: 65px;
+  animation: beat 1.2s infinite;
+}
+
+@keyframes beat {
+  50% {transform:scale(1.18)}
+}
+
+/* PASSWORD */
+
+.display {
+  min-height: 48px;
+  font-size: 27px;
+  letter-spacing: 9px;
+  margin: 22px;
+  color: #b53770;
+}
+
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 12px;
+  max-width: 280px;
+  margin: auto;
+}
+
+.keypad button {
+  height: 58px;
+  border: none;
+  border-radius: 17px;
+  background: #fff0f6;
+  color: #a32e65;
+  font-size: 21px;
+  cursor: pointer;
+  transition: .2s;
+  box-shadow: 0 4px 10px #a63b6a18;
+}
+
+.keypad button:active {
+  transform: scale(.9);
+  background: #f8bad2;
+}
+
+.message {
+  color: #d43e76;
+  margin-top: 14px;
+  min-height: 25px;
+}
+
+/* BUTTONS */
+
+.main-btn {
+  background: linear-gradient(135deg,#e84e8a,#b93e80);
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 14px 28px;
+  font-size: 14px;
+  cursor: pointer;
+  margin-top: 20px;
+  box-shadow: 0 7px 18px #c64d843d;
+  transition: .3s;
+}
+
+.main-btn:hover {
+  transform: translateY(-3px);
+}
+
+/* GIFTS */
+
+.gift-grid {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 18px;
+  width: min(420px,95%);
+  margin-top: 30px;
+}
+
+.gift {
+  background: #fff8fb;
+  border: 2px solid white;
+  border-radius: 23px;
+  padding: 24px 10px;
+  cursor: pointer;
+  box-shadow: 0 8px 22px #b83b7020;
+  transition: .3s;
+}
+
+.gift:hover {
+  transform: translateY(-7px) rotate(-2deg);
+}
+
+.gift span {
+  display: block;
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.gift strong {
+  font-size: 14px;
+  color: #a43b69;
+}
+
+.gift-message {
+  margin-top: 25px;
+  color: #bd3e76;
+  min-height: 30px;
+}
+
+/* FLOATING EMOJIS */
+
+.floating {
+  position: fixed;
+  bottom: -50px;
+  pointer-events: none;
+  z-index: 10;
+  animation: floatUp 3.8s linear forwards;
+}
+
+@keyframes floatUp {
+  0% {
+    transform:translateY(0) rotate(0deg);
+    opacity:1;
+  }
+  100% {
+    transform:translateY(-110vh) rotate(40deg);
+    opacity:0;
+  }
+}
+
+/* =================================
+   BEAUTIFUL THREE-TIER CAKE
+================================= */
+
+.beautiful-cake {
+  position: relative;
+  width: 300px;
+  height: 300px;
+  margin: 65px auto 15px;
+  filter: drop-shadow(0 15px 18px #b94c7530);
+}
+
+.tier {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  background: linear-gradient(
+    135deg,
+    #fff8f6,
+    #ffc7d9,
+    #fff0f5
+  );
+  border: 3px solid #fff;
+  box-shadow:
+    inset 0 -8px 12px #ec8eae50,
+    0 5px 10px #c45b8140;
+  border-radius: 12px 12px 19px 19px;
+}
+
+.tier-top {
+  width: 112px;
+  height: 68px;
+  top: 65px;
+  z-index: 3;
+}
+
+.tier-middle {
+  width: 190px;
+  height: 75px;
+  top: 125px;
+  z-index: 2;
+}
+
+.tier-bottom {
+  width: 270px;
+  height: 83px;
+  top: 190px;
+  z-index: 1;
+}
+
+.tier:before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 22px;
+  top: -9px;
+  left: 0;
+  background: linear-gradient(white,#ffe8ef);
+  border-radius: 50%;
+  border: 2px solid #fff;
+}
+
+.tier:after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 12px;
+  bottom: 7px;
+  left: 0;
+  background: #fff5f8;
+  opacity: .9;
+  border-radius: 50%;
+}
+
+/* ICING */
+
+.icing-drip {
+  position: absolute;
+  top: 7px;
+  left: 0;
+  width: 100%;
+  height: 20px;
+  background: #fff;
+  border-radius: 50%;
+}
+
+.icing-drip:after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 15px;
+  top: 8px;
+  background:
+    radial-gradient(ellipse at 15% 0%,white 0 12px,transparent 13px),
+    radial-gradient(ellipse at 50% 0%,white 0 10px,transparent 11px),
+    radial-gradient(ellipse at 85% 0%,white 0 12px,transparent 13px);
+}
+
+/* NAME PLAQUE */
+
+.name-plaque {
+  position: absolute;
+  z-index: 5;
+  top: 29px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 150px;
+  padding: 7px 3px;
+  border-radius: 20px;
+  background: linear-gradient(135deg,#d94f83,#f28db2);
+  border: 2px solid #fff4f8;
+  color: white;
+  font-family: 'Playfair Display',serif;
+  font-size: 19px;
+  font-weight: bold;
+  white-space: nowrap;
+  text-shadow: 0 1px 3px #923355;
+  box-shadow: 0 3px 10px #b94d7540;
+}
+
+/* DECORATIONS */
+
+.cake-flower,
+.cake-heart,
+.pearl {
+  position: absolute;
+  z-index: 5;
+}
+
+.cake-flower {
+  font-size: 19px;
+}
+
+.flower1 {left:12px;top:35px}
+.flower2 {right:12px;top:35px}
+.flower3 {left:22px;top:43px}
+.flower4 {right:22px;top:43px}
+
+.cake-heart {
+  color: #e65a91;
+  font-size: 19px;
+}
+
+.cake-heart.heart2 {
+  left:15px;
+  top:20px;
+}
+
+.cake-heart.heart3 {
+  right:65px;
+  top:22px;
+}
+
+.cake-heart.heart4 {
+  left:65px;
+  top:22px;
+}
+
+.pearl {
+  color:#e4a64e;
+  font-size:9px;
+}
+
+.pearl1 {left:20px;top:35px}
+.pearl2 {right:20px;top:35px}
+.pearl3 {left:50px;top:43px}
+
+/* CANDLE */
+
+.candle-holder {
+  position:absolute;
+  top:5px;
+  left:50%;
+  transform:translateX(-50%);
+  width:25px;
+  height:65px;
+  z-index:8;
+}
+
+.candle {
+  position:absolute;
+  width:13px;
+  height:49px;
+  top:16px;
+  left:6px;
+  border-radius:5px;
+  background:repeating-linear-gradient(
+    45deg,
+    #fff 0px,
+    #fff 7px,
+    #ff91b6 7px,
+    #ff91b6 13px
+  );
+  box-shadow:0 0 8px #ff9fbe;
+}
+
+.flame {
+  position:absolute;
+  width:21px;
+  height:29px;
+  top:-10px;
+  left:2px;
+  background:radial-gradient(
+    ellipse at 50% 70%,
+    #fff9a9,
+    #ffbd4a 50%,
+    #ff743e
+  );
+  border-radius:50% 50% 50% 0;
+  transform:rotate(-45deg);
+  box-shadow:
+    0 0 15px #ffb52d,
+    0 0 30px #ffb52d,
+    0 0 45px #ff8b38;
+  animation:flicker .5s infinite alternate;
+}
+
+.flame.out {
+  display:none;
+}
+
+@keyframes flicker {
+  from {transform:rotate(-45deg) scale(1)}
+  to {transform:rotate(-40deg) scale(.85)}
+}
+
+/* CAKE PLATE */
+
+.cake-plate {
+  position:absolute;
+  width:295px;
+  height:24px;
+  bottom:0;
+  left:50%;
+  transform:translateX(-50%);
+  background:linear-gradient(#fff,#f6b7d0,#fff);
+  border:3px solid white;
+  border-radius:50%;
+  box-shadow:0 8px 18px #ba608a35;
+}
+
+/* SPARKLES */
+
+.cake-sparkle {
+  position:absolute;
+  font-size:25px;
+  animation:sparkle 1.5s infinite alternate;
+}
+
+.sparkle1 {left:0;top:100px}
+.sparkle2 {right:0;top:145px}
+.sparkle3 {right:20px;top:35px}
+
+@keyframes sparkle {
+  from {
+    opacity:.4;
+    transform:scale(.8) rotate(0deg);
+  }
+  to {
+    opacity:1;
+    transform:scale(1.3) rotate(25deg);
+  }
+}
+
+/* FINAL MESSAGE */
+
+.final-message {
+  display:none;
+  margin-top:30px;
+  max-width:500px;
+  animation:appear 1s ease;
+}
+
+.final-message h2 {
+  font-size:clamp(30px,6vw,44px);
+  color:#d13d78;
+}
+
+.final-message p {
+  font-size:15px;
+  line-height:2;
+  margin-top:18px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:400px) {
+
+  .card {
+    padding:28px 16px;
+  }
+
+  .gift-grid {
+    gap:12px;
+  }
+
+  .gift {
+    padding:19px 6px;
+  }
+
+  .beautiful-cake {
+    transform:scale(.9);
+    margin-top:45px;
+    margin-bottom:0;
+  }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- =================================
+     PAGE 1: SECRET PASSWORD
+================================= -->
+
+<section class="screen active" id="lock">
+
+  <div class="card">
+
+    <div class="heart">💗</div>
+
+    <h1>Hey, My Love!</h1>
+
+    <p>
+      Someone has a very special surprise waiting for you...
+    </p>
+
+    <p style="margin-top:12px">
+      🔐 Enter your birthday to unlock it
+    </p>
+
+    <div class="display" id="display">________</div>
+
+    <div class="keypad">
+
+      <button onclick="press(1)">1</button>
+      <button onclick="press(2)">2</button>
+      <button onclick="press(3)">3</button>
+
+      <button onclick="press(4)">4</button>
+      <button onclick="press(5)">5</button>
+      <button onclick="press(6)">6</button>
+
+      <button onclick="press(7)">7</button>
+      <button onclick="press(8)">8</button>
+      <button onclick="press(9)">9</button>
+
+      <button onclick="clearCode()">⌫</button>
+      <button onclick="press(0)">0</button>
+      <button onclick="checkCode()">❤️</button>
+
+    </div>
+
+    <div class="message" id="error"></div>
+
+    <p style="font-size:11px;margin-top:12px">
+      A little surprise, made with lots of love 💕
+    </p>
+
+  </div>
+
+</section>
+
+
+<!-- =================================
+     PAGE 2: LOVE GIFTS
+================================= -->
+
+<section class="screen" id="gifts">
+
+  <div class="heart">🎁</div>
+
+  <h1>Your Gifts Await!</h1>
+
+  <p>
+    Choose a little surprise from your girl ❤️
+  </p>
+
+  <div class="gift-grid">
+
+    <div class="gift" onclick="celebrate('💋')">
+      <span>💋</span>
+      <strong>Sweet Kisses</strong>
+    </div>
+
+    <div class="gift" onclick="celebrate('🤗')">
+      <span>🫂</span>
+      <strong>Warm Hugs</strong>
+    </div>
+
+    <div class="gift" onclick="celebrate('❤️')">
+      <span>❤️</span>
+      <strong>Endless Love</strong>
+    </div>
+
+    <div class="gift" onclick="celebrate('🥰')">
+      <span>🥰</span>
+      <strong>All My Affection</strong>
+    </div>
+
+  </div>
+
+  <p class="gift-message" id="gift-message">
+    Every gift comes with a million feelings 💗
+  </p>
+
+  <button class="main-btn" onclick="showCake()">
+    One Last Surprise 🎂
+  </button>
+
+</section>
+
+
+<!-- =================================
+     PAGE 3: BEAUTIFUL BIRTHDAY CAKE
+================================= -->
+
+<section class="screen" id="cake-page">
+
+  <div class="heart">🎂</div>
+
+  <h1>Happy Birthday!</h1>
+
+  <p>
+    Today is all about YOU, my favourite person!
+  </p>
+
+  <div class="beautiful-cake">
+
+    <!-- CANDLE -->
+
+    <div class="candle-holder">
+      <div class="flame" id="flame"></div>
+      <div class="candle"></div>
+    </div>
+
+    <!-- TOP TIER -->
+
+    <div class="tier tier-top">
+
+      <div class="icing-drip"></div>
+
+      <span class="cake-heart">♥</span>
+
+      <span class="pearl pearl1">●</span>
+      <span class="pearl pearl2">●</span>
+      <span class="pearl pearl3">●</span>
+
+    </div>
+
+    <!-- MIDDLE TIER -->
+
+    <div class="tier tier-middle">
+
+      <div class="name-plaque">
+        jaanuluu ❤️
+      </div>
+
+      <span class="cake-flower flower1">🌸</span>
+      <span class="cake-flower flower2">🌹</span>
+
+      <span class="cake-heart heart2">♥</span>
+
+    </div>
+
+    <!-- BOTTOM TIER -->
+
+    <div class="tier tier-bottom">
+
+      <span class="cake-flower flower3">🌸</span>
+      <span class="cake-flower flower4">🌹</span>
+
+      <span class="cake-heart heart3">♥</span>
+      <span class="cake-heart heart4">♥</span>
+
+    </div>
+
+    <div class="cake-plate"></div>
+
+    <div class="cake-sparkle sparkle1">✨</div>
+    <div class="cake-sparkle sparkle2">✨</div>
+    <div class="cake-sparkle sparkle3">✦</div>
+
+  </div>
+
+  <h2 style="margin-top:35px">
+    ✨ Make a Wish! ✨
+  </h2>
+
+  <p id="instruction">
+    Blow the candle and make a beautiful wish 🕯️
+  </p>
+
+  <button
+    class="main-btn"
+    id="blow-btn"
+    onclick="blowCandle()"
+  >
+    💨 Blow the Candle
+  </button>
+
+  <!-- FINAL BIRTHDAY MESSAGE -->
+
+  <div class="final-message" id="final">
+
+    <div class="heart">❤️</div>
+
+    <h2>Happy Birthday, Jaanuluu!</h2>
+
+    <p>
+
+      You are one of the most beautiful parts of my life. ❤️
+
+      <br><br>
+
+      I wish you endless happiness, success, laughter and love.
+      May all your dreams come true.
+
+      <br><br>
+
+      No matter how many birthdays come and go,
+      I hope I get to celebrate every single one with you.
+
+      <br><br>
+
+      You deserve all the happiness in this world.
+      Keep smiling, keep shining and always remember
+      that someone loves you more than words can explain.
+
+      <br><br>
+
+      I wish I could hug you right now and make
+      this day even more special.
+
+      <br><br>
+
+      I LOVE YOU SO MUCH! 💋
+
+      <br><br>
+
+      <strong>Forever yours,</strong>
+
+      <br>
+
+      <strong>From Your Love ❤️</strong>
+
+    </p>
+
+  </div>
+
+</section>
+
+
+<!-- =================================
+     JAVASCRIPT
+================================= -->
+
+<script>
+
+// PERSONALIZED DETAILS
+
+const BIRTHDAY_CODE = "28121998";
+const BOYFRIEND_NAME = "jaanuluu";
+
+let entered = "";
+
+
+// PASSWORD KEYPAD
+
+function press(number) {
+
+  if(entered.length >= 8) return;
+
+  entered += number;
+
+  document.getElementById("display").textContent =
+    "●".repeat(entered.length);
+
+  document.getElementById("error").textContent = "";
+
+}
+
+
+function clearCode() {
+
+  entered = entered.slice(0,-1);
+
+  document.getElementById("display").textContent =
+    entered.length ? "●".repeat(entered.length) : "________";
+
+}
+
+
+function checkCode() {
+
+  if(entered === BIRTHDAY_CODE) {
+
+    document.getElementById("error").textContent =
+      "Unlocked! You are my favourite person ❤️";
+
+    setTimeout(() => {
+      goTo("gifts");
+    },700);
+
+  } else {
+
+    document.getElementById("error").textContent =
+      "Oops! Try again, birthday boy 💗";
+
+    entered = "";
+
+    document.getElementById("display").textContent =
+      "________";
+
+  }
+
+}
+
+
+// PAGE NAVIGATION
+
+function goTo(page) {
+
+  document.querySelectorAll(".screen").forEach(screen => {
+    screen.classList.remove("active");
+  });
+
+  document.getElementById(page).classList.add("active");
+
+  window.scrollTo(0,0);
+
+}
+
+
+// FLOATING EMOJI ANIMATION
+
+function celebrate(emoji) {
+
+  document.getElementById("gift-message").textContent =
+    "Sending you unlimited " + emoji + " from me! ❤️";
+
+  for(let i=0; i<35; i++) {
+
+    setTimeout(() => {
+
+      const element = document.createElement("div");
+
+      element.className = "floating";
+
+      element.textContent = emoji;
+
+      element.style.left = Math.random()*100 + "vw";
+
+      element.style.fontSize =
+        (20 + Math.random()*30) + "px";
+
+      element.style.animationDuration =
+        (2.5 + Math.random()*2) + "s";
+
+      document.body.appendChild(element);
+
+      setTimeout(() => element.remove(),5000);
+
+    },i*70);
+
+  }
+
+}
+
+
+// OPEN THE CAKE PAGE
+
+function showCake() {
+
+  document.querySelector(".name-plaque").textContent =
+    BOYFRIEND_NAME + " ❤️";
+
+  goTo("cake-page");
+
+}
+
+
+// BLOW THE CANDLE
+
+function blowCandle() {
+
+  const flame = document.getElementById("flame");
+
+  if(flame.classList.contains("out")) return;
+
+  // Extinguish candle
+
+  flame.classList.add("out");
+
+  document.getElementById("instruction").textContent =
+    "Your wish is on its way to the universe! ✨";
+
+  document.getElementById("blow-btn").style.display =
+    "none";
+
+  // Reveal birthday message
+
+  document.getElementById("final").style.display =
+    "block";
+
+  // Magical heart shower
+
+  const emojis = [
+    "❤️","✨","💗","💕","🌹","💋","🥰"
+  ];
+
+  for(let i=0;i<55;i++) {
+
+    setTimeout(() => {
+
+      const element = document.createElement("div");
+
+      element.className = "floating";
+
+      element.textContent =
+        emojis[Math.floor(Math.random()*emojis.length)];
+
+      element.style.left =
+        Math.random()*100+"vw";
+
+      element.style.fontSize =
+        (20 + Math.random()*25)+"px";
+
+      document.body.appendChild(element);
+
+      setTimeout(() => element.remove(),5000);
+
+    },i*60);
+
+  }
+
+}
+
+</script>
+
+</body>
+</html>
